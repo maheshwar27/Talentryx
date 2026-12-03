@@ -22,20 +22,6 @@ A smart, automated multi-agent platform powered by **LangGraph**, **Pydantic**, 
 
 ---
 
-## How It Works
-
-```mermaid
-graph TD
-    A[Start] --> B[Load Candidate Profile]
-    B --> C[Discover Jobs from Sources]
-    C --> D[Normalize Job Listings]
-    D --> E[Multi-Signal Deduplication]
-    E --> F[Hard Filters & Relevance Scoring]
-    F --> G[Rank & Categorize Opportunities]
-    G --> H[Persist to Database PostgreSQL/SQLite]
-    H --> I[Generate Excel & Dispatch Email]
-    I --> J[End]
-```
 
 ---
 
